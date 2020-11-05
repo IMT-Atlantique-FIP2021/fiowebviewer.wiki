@@ -30,4 +30,4 @@ $ ./fio-webviewer.sh --webviewer-tag FIO-WRITE --webviewer-name FIO-TESTING --na
 ```shell
 $ ./fio-webviewer.sh --webviewer-tag FIO-READ --webviewer-name FIO-TESTING --name=randread --iodepth=16 --rw=randread --bs=4k --direct=0 --size=512M --numjobs=4 --runtime=240
 ```
-[DOCS](https://docs.cloud.oracle.com/en-us/iaas/Content/Block/References/samplefiocommandslinux.htm)
+[Fio - Docs](https://docs.cloud.oracle.com/en-us/iaas/Content/Block/References/samplefiocommandslinux.htm)
