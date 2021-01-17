@@ -10,10 +10,22 @@ The application processes and stores the fio logs and allows the user to view an
 
 # Installation
 
+## Installing FIO
+
+## Installing Fiowebviewer
+
 # Running the Fiowebviewer server
 
 # How to use
 
-**Touse**
+To use `fio-webviewer.sh`, simply pass fio parameters as input arguments. webviewer and fio options are optional, fio job parameters are required to run. This script adds --group_reporting and --log_avg_msec=1000 by default to all jobs. 
+If you want to override default aggregation set your own values in the arguments. 
+To tag results in fiowebviewer, simply add --webviewer-tag=example or --webviewer-tag example. If there is no --webviewer-tag= present, result will still be taged using only hostname (<hostname>).
+
+## Example of use
+
+I am running fiowebviewer on my local machine, 
+
+`./fio-webviewer.sh --webviewer-tag FIO-READ-WRITE --webviewer-name FIO-TESTRW --name=randwrite --iodepth=1 --rw=randwrite --bs=4k --direct=0 --size=512M --numjobs=2 --runtime=240 --output=~/fioviewer/test.txt`
 
 To use 
